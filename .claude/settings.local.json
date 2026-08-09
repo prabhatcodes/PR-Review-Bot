@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(python -c \"import requests, pydantic; print\\('deps ok'\\)\")",
+      "PowerShell(python \"C:\\\\Users\\\\SUYASH~1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-suyash-pc-Videos-Project-1-2\\\\c2647f2e-2a00-4824-9650-be2043132042\\\\scratchpad\\\\test_pipeline.py\")",
+      "PowerShell($scratch = \"C:\\\\Users\\\\SUYASH~1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-suyash-pc-Videos-Project-1-2\\\\c2647f2e-2a00-4824-9650-be2043132042\\\\scratchpad\"; python -m venv \"$scratch\\\\venv\"; & \"$scratch\\\\venv\\\\Scripts\\\\pip.exe\" install --quiet google-genai pydantic requests; if \\($?\\) { \"installed\" })",
+      "PowerShell($py = \"C:\\\\Users\\\\suyash-pc\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-suyash-pc-Videos-Project-1-2\\\\c2647f2e-2a00-4824-9650-be2043132042\\\\scratchpad\\\\venv\\\\Scripts\\\\python.exe\"; Set-Location \"C:\\\\Users\\\\suyash-pc\\\\Videos\\\\Project 1_2\"; & $py -c \"from reviewbot import model; from google.genai import types; c = types.GenerateContentConfig\\(response_mime_type='application/json', response_schema=model.Review, temperature=0.2\\); print\\('genai config ok, model =', model.MODEL\\)\"; & $py eval\\\\replay_historical_prs.py --help)"
+    ]
+  }
+}
